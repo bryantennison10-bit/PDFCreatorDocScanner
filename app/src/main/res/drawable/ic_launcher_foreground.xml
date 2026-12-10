@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Paper sheet with folded corner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30 L60,30 L74,44 L74,76 A4,4 0 0 1 70,80 L40,80 A4,4 0 0 1 36,76 L36,34 A4,4 0 0 1 40,30 Z" />
+    <path
+        android:fillColor="#FFD3C8"
+        android:pathData="M60,30 L74,44 L64,44 A4,4 0 0 1 60,40 Z" />
+    <!-- Text lines -->
+    <path
+        android:fillColor="#EF745C"
+        android:pathData="M43,54 L67,54 L67,57 L43,57 Z" />
+    <path
+        android:fillColor="#EF745C"
+        android:pathData="M43,62 L67,62 L67,65 L43,65 Z" />
+    <path
+        android:fillColor="#EF745C"
+        android:pathData="M43,70 L58,70 L58,73 L43,73 Z" />
+</vector>

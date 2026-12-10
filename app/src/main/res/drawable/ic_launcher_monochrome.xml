@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Single-colour version for Android 13+ themed icons: sheet with the text lines cut out -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M40,30 L60,30 L74,44 L74,76 A4,4 0 0 1 70,80 L40,80 A4,4 0 0 1 36,76 L36,34 A4,4 0 0 1 40,30 Z M43,54 L67,54 L67,57 L43,57 Z M43,62 L67,62 L67,65 L43,65 Z M43,70 L58,70 L58,73 L43,73 Z" />
+</vector>
